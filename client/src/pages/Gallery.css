@@ -1,0 +1,256 @@
+.gallery-page {
+    min-height: 100vh;
+    background: #fffaf7;
+    padding-bottom: 40px;
+}
+
+.gallery-header {
+    background: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.gallery-header h1 {
+    color: #6545a4;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.gallery-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.gallery-header button {
+    background: #7652b5;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.gallery-main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 25px;
+}
+
+.gallery-banner {
+    background: linear-gradient(120deg, #f1e8ff, #ffe9ed);
+    padding: 40px 25px;
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.gallery-banner h2 {
+    color: #6545a4;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.gallery-banner p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.gallery-filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.gallery-filters input {
+    flex: 1;
+    min-width: 220px;
+    padding: 13px 16px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+}
+
+.gallery-filters input:focus {
+    border-color: #7652b5;
+}
+
+.category-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.category-filters button {
+    padding: 10px 17px;
+    border: 1px solid #d8c9ef;
+    border-radius: 20px;
+    background: white;
+    color: #6545a4;
+    font-size: 14px;
+}
+
+.category-filters button.selected,
+.category-filters button:hover {
+    background: #7652b5;
+    color: white;
+}
+
+.artwork-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.artwork-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s ease;
+}
+
+.artwork-card:hover {
+    transform: translateY(-5px);
+}
+
+.artwork-image {
+    width: 100%;
+    height: 220px;
+    background: #f1eafa;
+}
+
+.artwork-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.artwork-info {
+    padding: 18px;
+}
+
+.artwork-category {
+    display: inline-block;
+    background: #f1eafa;
+    color: #6545a4;
+    padding: 5px 11px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.artwork-info h3 {
+    color: #333;
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.artwork-info > p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.artwork-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #666;
+    font-size: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+}
+
+.artwork-likes {
+    color: #e45d76;
+    font-size: 13px;
+    margin-top: 13px;
+}
+
+.gallery-message,
+.gallery-error {
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 16px;
+}
+
+.gallery-error {
+    color: #d33;
+}
+
+.gallery-empty {
+    text-align: center;
+    background: white;
+    border-radius: 14px;
+    padding: 55px 20px;
+}
+
+.gallery-empty span {
+    font-size: 45px;
+}
+
+.gallery-empty h3 {
+    color: #6545a4;
+    margin: 15px 0 10px;
+}
+
+.gallery-empty p {
+    color: #777;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .artwork-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-header {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .gallery-header h1 {
+        font-size: 21px;
+    }
+
+    .gallery-header button {
+        padding: 9px 12px;
+    }
+
+    .gallery-main {
+        padding: 20px 15px;
+    }
+
+    .gallery-banner {
+        padding: 30px 18px;
+    }
+
+    .gallery-banner h2 {
+        font-size: 22px;
+    }
+
+    .gallery-filters {
+        align-items: stretch;
+    }
+
+    .category-filters {
+        justify-content: center;
+    }
+
+    .artwork-grid {
+        grid-template-columns: 1fr;
+    }
+}

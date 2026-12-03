@@ -1,0 +1,408 @@
+.artwork-details-page {
+    min-height: 100vh;
+    background: #fffaf7;
+    padding-bottom: 50px;
+}
+
+.details-header {
+    background: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.details-header h1 {
+    color: #6545a4;
+    font-size: 25px;
+}
+
+.details-header button {
+    background: #7652b5;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.details-header button:hover {
+    background: #6545a4;
+}
+
+.details-main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.details-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.details-image {
+    width: 100%;
+    height: 380px;
+    background: #f5f0fb;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.details-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.details-information {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.details-category {
+    background: #eee7fa;
+    color: #6545a4;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.details-information h2 {
+    color: #333;
+    font-size: 29px;
+}
+
+.details-description {
+    color: #666;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.details-artist {
+    background: #fff7f0;
+    width: 100%;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.details-artist p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.details-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.details-actions button {
+    background: #e85d75;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.details-actions button:hover {
+    background: #d94360;
+}
+
+.details-actions .report-artwork-button {
+    background: #fff0f0;
+    color: #c62828;
+    border: 1px solid #f3caca;
+}
+
+.details-actions .report-artwork-button:hover {
+    background: #ffe1e1;
+}
+
+/* Report Artwork Form */
+
+.report-artwork-form {
+    width: 100%;
+    box-sizing: border-box;
+    background: #faf7ff;
+    border: 1px solid #e5daf7;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.report-artwork-form h3 {
+    color: #6545a4;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.report-artwork-form > p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.report-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 17px;
+}
+
+.report-field label {
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.report-field select,
+.report-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+}
+
+.report-field select:focus,
+.report-field textarea:focus {
+    border-color: #7652b5;
+}
+
+.report-field textarea {
+    resize: vertical;
+}
+
+.report-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.report-form-actions button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.report-form-actions button:first-child {
+    background: #7652b5;
+    color: white;
+}
+
+.report-form-actions button:first-child:hover {
+    background: #6545a4;
+}
+
+.report-form-actions button:first-child:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.report-form-actions button:last-child {
+    background: #eee8f8;
+    color: #6545a4;
+}
+
+.report-form-actions button:last-child:hover {
+    background: #e2d7f5;
+}
+
+.details-comments {
+    background: white;
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.details-comments h2 {
+    color: #6545a4;
+    margin-bottom: 22px;
+    font-size: 23px;
+}
+
+.details-comments form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.details-comments textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    outline: none;
+    resize: vertical;
+    font-size: 14px;
+}
+
+.details-comments textarea:focus {
+    border-color: #7652b5;
+}
+
+.details-comments form button {
+    align-self: flex-start;
+    background: #7652b5;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.details-comments form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.comment-safety {
+    color: #777;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.approved-comments {
+    margin-top: 25px;
+}
+
+.comment-card {
+    padding: 16px;
+    background: #faf7ff;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.comment-card strong {
+    color: #6545a4;
+}
+
+.comment-card p {
+    color: #555;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.no-comments {
+    color: #888;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.details-error {
+    color: #d93025;
+    background: #fff0ef;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.details-success {
+    color: #18864b;
+    background: #eaf8ef;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.artwork-details-message {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 25px;
+    text-align: center;
+    color: #6545a4;
+}
+
+.artwork-details-message button {
+    background: #7652b5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .details-header {
+        padding: 18px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .details-header h1 {
+        font-size: 21px;
+    }
+
+    .details-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .details-image {
+        height: 280px;
+    }
+
+    .details-information h2 {
+        font-size: 24px;
+    }
+
+    .details-comments {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .details-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .details-image {
+        height: 230px;
+    }
+
+    .details-main {
+        padding: 0 12px;
+        margin-top: 20px;
+    }
+
+    .report-artwork-form {
+        padding: 17px;
+    }
+
+    .report-form-actions {
+        flex-direction: column;
+    }
+
+    .report-form-actions button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,239 @@
+.dashboard-page {
+    min-height: 100vh;
+    background: #fffaf7;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-brand span {
+    font-size: 32px;
+}
+
+.dashboard-brand h2 {
+    color: #6545a4;
+    font-size: 23px;
+}
+
+.dashboard-user {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #555;
+    font-size: 14px;
+}
+
+.dashboard-user button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #7652b5;
+    color: white;
+    font-weight: 600;
+}
+
+.dashboard-main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.dashboard-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 55px 45px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #f5e9ff, #e4f5ff);
+    gap: 25px;
+}
+
+.welcome-label {
+    color: #7652b5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.dashboard-welcome h1 {
+    color: #48336e;
+    font-size: 34px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.dashboard-welcome p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 570px;
+}
+
+.welcome-art {
+    font-size: 65px;
+    white-space: nowrap;
+}
+
+.dashboard-intro {
+    text-align: center;
+    margin: 55px 0 30px;
+}
+
+.dashboard-intro h2 {
+    color: #49356f;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.dashboard-intro p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    padding: 25px 20px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 25px rgba(0, 0, 0, 0.10);
+}
+
+.dashboard-card-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+    color: #49356f;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 62px;
+    margin-bottom: 18px;
+}
+
+.dashboard-card button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #7652b5;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dashboard-card button:hover,
+.dashboard-user button:hover {
+    background: #6545a4;
+}
+
+.dashboard-safety {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 40px;
+    padding: 22px 25px;
+    background: #eaf8ef;
+    border-radius: 13px;
+}
+
+.dashboard-safety > span {
+    font-size: 35px;
+}
+
+.dashboard-safety h3 {
+    color: #287747;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.dashboard-safety p {
+    color: #587363;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.dashboard-footer {
+    padding: 22px;
+    background: white;
+    color: #888;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+@media (max-width: 900px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 28px;
+    }
+
+    .welcome-art {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .dashboard-user {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dashboard-welcome {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 25px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-intro h2 {
+        font-size: 22px;
+    }
+}

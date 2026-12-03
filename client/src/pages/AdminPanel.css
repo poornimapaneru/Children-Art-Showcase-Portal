@@ -1,0 +1,261 @@
+.admin-panel {
+    min-height: 100vh;
+    background: #f7f5fb;
+    padding-bottom: 50px;
+}
+
+.admin-header {
+    background: white;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.admin-header h1 {
+    color: #6545a4;
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.admin-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.admin-header button,
+.admin-refresh {
+    background: #7652b5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.admin-main {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.admin-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.admin-tabs button {
+    border: none;
+    background: #f2edf9;
+    color: #6545a4;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.admin-tabs button.active {
+    background: #7652b5;
+    color: white;
+}
+
+.admin-section {
+    background: white;
+    padding: 28px;
+    border-radius: 13px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.admin-section h2 {
+    color: #6545a4;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.analytics-card {
+    background: #f7f2ff;
+    border: 1px solid #eee5fa;
+    padding: 24px 15px;
+    border-radius: 11px;
+    text-align: center;
+}
+
+.analytics-card h3 {
+    color: #7652b5;
+    font-size: 29px;
+    margin-bottom: 9px;
+}
+
+.analytics-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.admin-refresh {
+    margin-top: 10px;
+}
+
+.admin-item {
+    border: 1px solid #eee7f5;
+    background: #fffdfd;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+.admin-item h3 {
+    color: #6545a4;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.admin-item p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.admin-item img {
+    width: 180px;
+    height: 150px;
+    object-fit: contain;
+    background: #f5f0fb;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+
+.admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.admin-actions button,
+.admin-item > button {
+    border: none;
+    background: #248b58;
+    color: white;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.admin-actions button:hover,
+.admin-item > button:hover {
+    opacity: 0.88;
+}
+
+.admin-actions .reject-button,
+.admin-item > button.reject-button {
+    background: #d94c4c;
+}
+
+.admin-error {
+    background: #fff0ef;
+    color: #c62828;
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.admin-success {
+    background: #eaf8ef;
+    color: #18864b;
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.admin-loading {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6545a4;
+    font-size: 20px;
+}
+
+@media (max-width: 900px) {
+    .analytics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .admin-header h1 {
+        font-size: 23px;
+    }
+
+    .admin-main {
+        padding: 0 12px;
+        margin-top: 20px;
+    }
+
+    .admin-tabs {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .admin-tabs button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .admin-section {
+        padding: 18px;
+    }
+
+    .admin-section h2 {
+        font-size: 20px;
+    }
+
+    .analytics-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .analytics-card {
+        padding: 18px 8px;
+    }
+
+    .analytics-card h3 {
+        font-size: 24px;
+    }
+
+    .analytics-card p {
+        font-size: 12px;
+    }
+
+    .admin-item {
+        padding: 15px;
+    }
+
+    .admin-actions button {
+        flex: 1;
+    }
+}

@@ -1,0 +1,380 @@
+.parent-profile-page {
+    min-height: 100vh;
+    background: #fffaf7;
+    padding-bottom: 40px;
+}
+
+.parent-profile-header {
+    background: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.parent-profile-header h1 {
+    color: #6545a4;
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.parent-profile-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.parent-profile-header button {
+    background: #7652b5;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.parent-profile-main {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.profile-banner {
+    background: linear-gradient(120deg, #f1e8ff, #ffe9ed);
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.profile-avatar {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 15px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+}
+
+.profile-banner h2 {
+    color: #6545a4;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.profile-banner p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.profile-form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.profile-form-card h2 {
+    color: #6545a4;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.profile-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.profile-field label {
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-field input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.profile-field input:focus {
+    border-color: #7652b5;
+}
+
+.profile-field input:disabled {
+    background: #f3f3f3;
+    color: #777;
+    cursor: not-allowed;
+}
+
+.profile-field small {
+    color: #888;
+    font-size: 12px;
+}
+
+.profile-save-button {
+    padding: 14px;
+    background: #7652b5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-save-button:hover {
+    background: #6545a4;
+}
+
+.profile-save-button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.profile-error {
+    background: #fff0f0;
+    color: #c62828;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.profile-success {
+    background: #eaf8ed;
+    color: #287b3c;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Child Profile Management */
+
+.child-management-section {
+    margin-top: 30px;
+}
+
+.child-section-heading {
+    margin-bottom: 20px;
+}
+
+.child-section-heading h2 {
+    color: #6545a4;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.child-section-heading p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.child-form-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.child-form-card h3 {
+    color: #6545a4;
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.child-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.child-form-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.child-cancel-button {
+    padding: 14px 22px;
+    background: #eee8f8;
+    color: #6545a4;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.child-list {
+    margin-top: 30px;
+}
+
+.child-list > h3 {
+    color: #6545a4;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.child-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.child-profile-card {
+    background: white;
+    padding: 23px;
+    border-radius: 13px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0eafa;
+}
+
+.child-profile-icon {
+    width: 48px;
+    height: 48px;
+    background: #f1e8ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 13px;
+}
+
+.child-profile-card h4 {
+    color: #6545a4;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.child-profile-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.child-card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 17px;
+}
+
+.child-card-actions button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.child-card-actions button:first-child {
+    background: #eee8f8;
+    color: #6545a4;
+}
+
+.child-card-actions button:last-child {
+    background: #fff0f0;
+    color: #c62828;
+}
+
+.child-empty-state {
+    background: white;
+    border: 1px dashed #d6c7ee;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.child-empty-state span {
+    font-size: 35px;
+}
+
+.child-empty-state p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.profile-privacy {
+    background: #f4efff;
+    color: #6545a4;
+    padding: 15px;
+    border-radius: 9px;
+    margin-top: 22px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.profile-loading {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6545a4;
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    .parent-profile-header {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .parent-profile-header h1 {
+        font-size: 21px;
+    }
+
+    .parent-profile-header button {
+        padding: 9px 12px;
+    }
+
+    .parent-profile-main {
+        padding: 20px 14px;
+    }
+
+    .profile-banner {
+        padding: 28px 18px;
+    }
+
+    .profile-form-card {
+        padding: 22px 17px;
+    }
+
+    .child-form-card {
+        padding: 22px 17px;
+    }
+
+    .child-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .child-form-actions {
+        flex-direction: column;
+    }
+
+    .child-cancel-button {
+        width: 100%;
+    }
+}

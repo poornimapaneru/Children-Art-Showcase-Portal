@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf7;
+    color: #333;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 30px;
+    text-align: center;
+}
+
+.app-container h1 {
+    color: #6545a4;
+    font-size: 32px;
+}
+
+.app-container p {
+    font-size: 17px;
+    color: #666;
+}
+
+.app-container button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    background: #7652b5;
+    color: white;
+    font-size: 15px;
+}
+
+.app-container button:hover {
+    background: #6545a4;
+}
